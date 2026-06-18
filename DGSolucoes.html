@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DG Soluções · Criação de Sites</title>
+<meta name="description" content="O site que o seu negócio precisa para vender mais. À vista R$ 697 ou assinatura a partir de R$ 69,90/mês.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'SEU_PIXEL_ID');   /* <<< troque SEU_PIXEL_ID pelo número do seu Pixel */
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=SEU_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+<style>
+  :root{
+    --ink:#eef1f8;
+    --ink-soft:#a7afc4;
+    --ink-mute:#727b95;
+    --line:rgba(255,255,255,.08);
+    --cyan:#2dd6d6;
+    --cyan-soft:rgba(45,214,214,.30);
+    --pink:#ff4d9d;
+    --pink-soft:rgba(255,77,157,.30);
+    --green-1:#36cd7e;
+    --green-2:#18a35d;
+    --card:rgba(11,14,30,.55);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Poppins',sans-serif;color:var(--ink);line-height:1.45;overflow-x:hidden;
+    background:
+      radial-gradient(900px 620px at 12% -6%, #1a3568 0%, transparent 55%),
+      radial-gradient(820px 560px at 92% -2%, #3a1546 0%, transparent 55%),
+      radial-gradient(800px 800px at 80% 60%, #2a0f33 0%, transparent 55%),
+      linear-gradient(180deg,#0c1024 0%,#080711 60%,#060509 100%);
+    background-attachment:fixed;
+  }
+
+  .wrap{max-width:900px;margin:0 auto;padding:clamp(26px,4.5vw,52px) clamp(16px,4vw,34px) clamp(40px,6vw,70px)}
+
+  /* HEADER */
+  .brand{display:flex;align-items:center;justify-content:center;gap:13px;margin-bottom:clamp(18px,3.5vw,34px)}
+  .logo{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;font-weight:800;font-size:19px;color:#fff;
+    background:linear-gradient(135deg,#4f9ff0,#b06fd0,#ff4d9d);box-shadow:0 8px 26px rgba(120,120,255,.3)}
+  .brand b{font-size:clamp(19px,3vw,26px);font-weight:600;letter-spacing:.16em;color:#e9ecf5}
+
+  /* HERO */
+  .hero{text-align:center;margin-bottom:clamp(28px,4.5vw,46px)}
+  .eyebrow{font-weight:500;letter-spacing:.46em;font-size:clamp(16px,3.6vw,32px);color:#c3cadb;text-transform:uppercase;padding-left:.46em}
+  .title{font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:.01em;margin:.05em 0 .3em;
+    font-size:clamp(70px,15vw,150px);
+    background:linear-gradient(95deg,#4f9ff0 0%,#6f8fe8 38%,#9a76db 68%,#b86fd0 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:clamp(13px,3.4vw,26px);font-weight:600;color:#c9cfde;margin:0 auto;white-space:nowrap}
+
+  /* PLANS */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.6vw,24px);align-items:stretch;margin-top:clamp(26px,4vw,40px)}
+  .card{position:relative;background:var(--card);border-radius:20px;padding:clamp(24px,3vw,34px) clamp(18px,2.6vw,28px);
+    display:flex;flex-direction:column;backdrop-filter:blur(10px);border:1.5px solid transparent;
+    transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+  .card.cyan{border-color:rgba(45,214,214,.55);box-shadow:0 0 0 1px rgba(45,214,214,.08),0 18px 50px -28px var(--cyan-soft);animation:breatheC 4.5s ease-in-out infinite}
+  .card.pink{border-color:rgba(255,77,157,.6);box-shadow:0 0 0 1px rgba(255,77,157,.08),0 18px 50px -28px var(--pink-soft);animation:breatheP 4.5s ease-in-out infinite}
+  @keyframes breatheC{50%{box-shadow:0 0 0 1px rgba(45,214,214,.18),0 22px 60px -26px var(--cyan-soft)}}
+  @keyframes breatheP{50%{box-shadow:0 0 0 1px rgba(255,77,157,.18),0 22px 60px -26px var(--pink-soft)}}
+  .card:hover{transform:translateY(-7px)}
+  .card.cyan:hover{box-shadow:0 28px 64px -24px var(--cyan-soft)}
+  .card.pink:hover{box-shadow:0 28px 64px -24px var(--pink-soft)}
+  /* reflexo que cruza o card ao passar o mouse (clipado por dentro p/ não cortar o selo) */
+  .shine{position:absolute;inset:0;border-radius:20px;overflow:hidden;pointer-events:none;z-index:1}
+  .shine::before{content:"";position:absolute;top:-20%;left:0;width:55%;height:140%;
+    background:linear-gradient(115deg,transparent 0%,rgba(255,255,255,.12) 50%,transparent 100%);
+    transform:translateX(-200%) skewX(-16deg);transition:transform .85s ease}
+  .card:hover .shine::before{transform:translateX(360%) skewX(-16deg)}
+  .card > *:not(.shine):not(.badge){position:relative;z-index:2}
+
+  .badge{position:absolute;top:-14px;right:24px;z-index:3;background:linear-gradient(90deg,#ff4d9d,#ff7ab8);color:#23040f;
+    font-weight:800;font-size:12px;letter-spacing:.16em;padding:7px 16px;border-radius:30px;box-shadow:0 8px 22px var(--pink-soft);
+    animation:pulseBadge 2.4s ease-in-out infinite}
+  @keyframes pulseBadge{50%{transform:scale(1.06)}}
+
+  .icon{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;margin:4px auto 16px}
+  .cyan .icon{background:radial-gradient(circle at 50% 38%,rgba(45,214,214,.22),rgba(45,214,214,.04));border:1px solid rgba(45,214,214,.35);color:var(--cyan);box-shadow:0 0 24px rgba(45,214,214,.18);animation:glowC 3.6s ease-in-out infinite}
+  .pink .icon{background:radial-gradient(circle at 50% 38%,rgba(255,77,157,.22),rgba(255,77,157,.04));border:1px solid rgba(255,77,157,.4);color:var(--pink);box-shadow:0 0 24px rgba(255,77,157,.18);animation:glowP 3.6s ease-in-out infinite}
+  @keyframes glowC{50%{box-shadow:0 0 46px rgba(45,214,214,.42)}}
+  @keyframes glowP{50%{box-shadow:0 0 46px rgba(255,77,157,.42)}}
+  .icon svg{width:33px;height:33px}
+
+  .pname{text-align:center;font-weight:800;letter-spacing:.2em;font-size:clamp(21px,3vw,28px)}
+  .cyan .pname{color:var(--cyan)}
+  .pink .pname{color:var(--pink)}
+  .ptag{text-align:center;color:var(--ink-soft);font-size:clamp(13.5px,2.2vw,16px);margin:6px 0 16px;font-weight:500}
+  .price{text-align:center;font-weight:800;color:#fff;font-size:clamp(44px,7.5vw,62px);line-height:1}
+  .price .per{font-size:.34em;font-weight:600;color:var(--ink-soft)}
+  .pnote{text-align:center;color:var(--ink-mute);font-size:13.5px;margin-top:8px;font-weight:500}
+  .divider{height:1px;background:var(--line);margin:20px 0}
+
+  .feats{list-style:none;display:flex;flex-direction:column;gap:13px;flex:1}
+  .feats li{display:flex;align-items:center;gap:12px;font-size:clamp(14px,2.2vw,16.5px);font-weight:500;color:#e2e6f1}
+  .check{flex-shrink:0;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:900;color:#04141a}
+  .cyan .check{background:var(--cyan)}
+  .pink .check{background:var(--pink);color:#23040f}
+
+  /* WHATSAPP */
+  .wpp{display:flex;align-items:center;justify-content:center;gap:18px;text-decoration:none;max-width:620px;margin:clamp(30px,5vw,46px) auto 0;
+    background:linear-gradient(135deg,var(--green-1),var(--green-2));border-radius:60px;
+    padding:clamp(16px,2.6vw,22px) clamp(22px,4vw,38px);box-shadow:0 16px 44px -16px rgba(34,170,90,.6);
+    position:relative;overflow:hidden;transition:transform .3s}
+  .wpp::before{content:"";position:absolute;inset:0;border-radius:60px;border:2px solid rgba(255,255,255,.55);animation:ring 2.8s ease-out infinite;opacity:0}
+  @keyframes ring{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.16);opacity:0}}
+  .wpp:hover{transform:translateY(-4px)}
+  .wpp .ico{width:46px;height:46px;background:rgba(255,255,255,.18);border-radius:50%;display:grid;place-items:center;flex-shrink:0}
+  .wpp .ico svg{width:25px;height:25px;fill:#fff}
+  .wpp-txt b{display:block;color:#fff;font-weight:800;font-size:clamp(18px,3.4vw,23px);line-height:1.1}
+  .wpp-txt span{color:rgba(255,255,255,.88);font-size:clamp(13px,2.2vw,14.5px);font-weight:500}
+
+  .foot{text-align:center;color:var(--ink-mute);letter-spacing:.18em;font-size:12.5px;font-weight:600;margin-top:clamp(34px,6vw,56px);text-transform:uppercase}
+
+  /* REVEAL */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+  /* RESPONSIVE */
+  @media (max-width:720px){
+    .plans{grid-template-columns:1fr}
+    .card.pink{order:-1} /* mostra o plano POPULAR primeiro no celular */
+  }
+  *:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:8px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand reveal"><div class="logo">DG</div><b>SOLUÇÕES</b></header>
+
+  <section class="hero">
+    <p class="eyebrow reveal">Criação de</p>
+    <h1 class="title reveal d1">SITES</h1>
+    <p class="sub reveal d2">O site que o seu negócio precisa para vender mais.</p>
+  </section>
+
+  <section class="plans">
+    <article class="card cyan reveal">
+      <span class="shine"></span>
+      <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13z"/></svg></div>
+      <h2 class="pname">À VISTA</h2>
+      <p class="ptag">Pague uma vez e o site é seu</p>
+      <div class="price">R$ 697</div>
+      <p class="pnote">site completo · pagamento único</p>
+      <div class="divider"></div>
+      <ul class="feats">
+        <li><span class="check">✓</span>Site profissional e responsivo</li>
+        <li><span class="check">✓</span>Domínio próprio (1º ano)</li>
+        <li><span class="check">✓</span>Hospedagem + SSL inclusos</li>
+        <li><span class="check">✓</span>Integração com WhatsApp</li>
+        <li><span class="check">✓</span>Otimização no Google (SEO)</li>
+        <li><span class="check">✓</span>Entrega em poucos dias</li>
+      </ul>
+    </article>
+
+    <article class="card pink reveal d1">
+      <span class="shine"></span>
+      <span class="badge">POPULAR</span>
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></div>
+      <h2 class="pname">ASSINATURA</h2>
+      <p class="ptag">Comece com pouco, pague por mês</p>
+      <div class="price">R$ 69,90<span class="per"> /mês</span></div>
+      <p class="pnote">entrada de R$ 199,99 + parcelas</p>
+      <div class="divider"></div>
+      <ul class="feats">
+        <li><span class="check">✓</span>Site profissional e responsivo</li>
+        <li><span class="check">✓</span>Entrada reduzida para começar</li>
+        <li><span class="check">✓</span>Domínio + hospedagem + SSL</li>
+        <li><span class="check">✓</span>Atualizações inclusas no plano</li>
+        <li><span class="check">✓</span>Suporte contínuo da DG</li>
+        <li><span class="check">✓</span>No ar enquanto o plano ativo</li>
+      </ul>
+    </article>
+  </section>
+
+  <a class="wpp reveal" id="wppBtn" href="#" target="_blank" rel="noopener">
+    <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.485 3.488"/></svg></span>
+    <span class="wpp-txt"><b>FALE NO WHATSAPP</b><span>Peça seu orçamento agora, sem compromisso</span></span>
+  </a>
+
+  <p class="foot reveal">DG Soluções · Criação de Sites Profissionais</p>
+</div>
+
+<script>
+  const WPP_NUMBER = "5511978562144"; // DG Soluções (11) 9.7856-2144
+  const msg = "Olá! Vim pelo site e quero um orçamento de criação de site.";
+  const wppBtn = document.getElementById('wppBtn');
+  wppBtn.href = `https://wa.me/${WPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+  // dispara a conversão no Pixel quando clicam para falar no WhatsApp
+  wppBtn.addEventListener('click', () => {
+    if (window.fbq) fbq('track', 'Contact', { content_name: 'Botao WhatsApp' });
+  });
+
+  const io = new IntersectionObserver(es=>es.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+  }),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
